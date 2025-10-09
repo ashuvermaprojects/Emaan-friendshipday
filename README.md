@@ -51,6 +51,6 @@ Follow me for more emotional surprise websites and creative dev content:
 
 If you found this project lovely, please consider giving it a ⭐ on [GitHub](https://github.com/chetanverma07)  
 Thank you for being here! 🫶  
-Made with emotions by **chetan**
+Made with emotions by **cheri**
 
 Even a small contribution helps me keep creating cute, emotional projects 💖
