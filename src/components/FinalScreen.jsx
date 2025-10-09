@@ -14,12 +14,12 @@ export default function FinalMessageScreen() {
   const [floatingElements, setFloatingElements] = useState([])
 
   const messages = [
-    "Hey dear XYZZ!",
-    "Thankyouu so muchh...",
+    "Hey dear Emaan!!",
+    "Thankyouu so muchh... <3",
     "For every laugh, every tear and everyy crazyyy gossip!!",
-    "You've been my consistet supporter, crime partner and friend! 🎉",
-    "Thank you for being the most amazing friend anyone could ask for! ✨",
-    "You're nothing less than a blessing for me <<3 and I pray you always stays like this! 🫶",
+    "You've been my supporter, crime partner and friend! 🎉",
+    "Thank you for being with me, for being my well wisher, for being my comfort! ✨",
+    "You're really one of the purest soul i've ever meet <<3 and I pray you always stays like this! 🫶",
     "Finally, wanna wish you a VERYY Happy Friendship Day Dear 💖",
   ]
 
