@@ -254,7 +254,7 @@ export default function MemoryGameScreen({ onGameComplete, gameCompleted }) {
               </motion.div>
 
               <h2 className="text-4xl md:text-5xl font-bold mb-4 py-1 bg-gradient-to-r from-yellow-400 via-orange-400 to-pink-500 bg-clip-text text-transparent">
-                Amazing PeriPeriRiyaa!
+                Amazing lixiii!
               </h2>
               <p className="text-gray-300 text-xl mb-2">Completed in {moves} moves!</p>
               <p className="text-gray-400">Opening our album...</p>
